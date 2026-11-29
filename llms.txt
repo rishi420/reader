@@ -1,0 +1,34 @@
+# Reader
+
+> Listen to PDFs, web articles and scanned pages on your iPhone. 50+ voices in 35+ languages, speed up to 8x, and it keeps playing in the background like music.
+
+Reader is made by Warif Rishi (RiverFlow Apps), an independent iOS developer. Free to download, with an optional Premium subscription.
+
+- Download: https://apps.apple.com/app/apple-store/id1575124024?pt=117198018&ct=reader-home&mt=8
+- Website: https://rishi420.github.io/reader/
+
+## Features
+
+- Listen to PDFs and websites: import from the Files app or straight from a web page.
+- Scan and listen: scan printed pages with the camera or pick photos, then hear the text.
+- Speak now or later: start listening right away, or save it to your list for later.
+- Background play: keep listening with the screen locked, like a song, with controls on the lock screen.
+- Speed up to 8x: slow it down to follow closely, or speed it up to get through more.
+- 50+ voices in 35+ languages, and you can add new voices.
+- Easy reading: a clean web reader view, a newspaper-style column view, colour themes and search inside PDFs.
+- Stay organised: unlimited folders, and password protection for files and folders.
+
+## Guides
+
+- [How to listen to web articles on iPhone](https://rishi420.github.io/reader/listen-to-articles-on-iphone.html): Have news, blog posts and long reads read aloud on your iPhone. The built-in Safari option, and how to save articles to listen to later with Reader.
+- [How to have a PDF read aloud on iPhone](https://rishi420.github.io/reader/read-pdf-aloud-on-iphone.html): Listen to a PDF on your iPhone or iPad: books, lecture notes, reports and printed pages. The free built-in way and how to listen to the whole document with Reader.
+- [How to listen faster: speed listening on iPhone](https://rishi420.github.io/reader/speed-listening-on-iphone.html): Speed listening means playing text to speech faster than normal reading speed. How to start slowly, build up, and listen at up to 8x on iPhone with Reader.
+- [How to make your iPhone read text aloud](https://rishi420.github.io/reader/text-to-speech-on-iphone.html): Turn on the iPhone's free built-in text to speech (Speak Selection and Speak Screen), and when a text to speech app like Reader works better for long documents.
+
+## Other apps by the same developer
+
+- [PDF Merge](https://rishi420.github.io/pdf-merge/): to merge and split PDFs
+- [PDF Pencil](https://rishi420.github.io/pdf-pencil/): to fill out and sign PDF forms
+- [Live Text Scanner](https://rishi420.github.io/live-text-scanner/): to scan text from images and paper
+- [Chore Wall](https://rishi420.github.io/chore-wall/): a chore chart and rewards app for kids
+- [Private Player](https://rishi420.github.io/private-player/): a private media player for Apple TV
